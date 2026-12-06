@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170b18">
+  <title>Настя, я люблю тебя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <canvas id="stars"></canvas>
+  <div class="cursor-aura"></div>
+  <div class="petal-layer" id="petalLayer"></div>
+
+  <header class="header">
+    <a class="monogram" href="#home">N<span>♥</span>M</a>
+    <div class="header-note"><i></i> MADE WITH ALL MY HEART</div>
+    <button class="music-btn" id="musicBtn"><span class="equalizer"><i></i><i></i><i></i><i></i></span><span id="musicText">SOUND OFF</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="hero-topline"><span>ДЛЯ САМОЙ ОСОБЕННОЙ</span><span>∞ / 001</span></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sparkle">✦</span> НАСТЯ, ЭТО ВСЁ ДЛЯ ТЕБЯ <span class="sparkle">✦</span></p>
+        <h1>Ты — моё<br><em>любимое</em><br>чудо.</h1>
+        <p class="hero-subtitle">Если бы у любви была форма,<br>она была бы похожа на тебя.</p>
+      </div>
+      <div class="heart-scene" id="heartScene">
+        <div class="heart-halo halo-one"></div><div class="heart-halo halo-two"></div>
+        <div class="heart-orbit orbit-a"><span>✦</span></div><div class="heart-orbit orbit-b"><span>♡</span></div>
+        <div class="heart-core" id="heartCore">
+          <div class="heart-shape" id="heartShape"></div>
+          <div class="heart-center-glow"></div>
+        </div>
+        <div class="heart-caption">HOVER OVER MY HEART <span>↗</span></div>
+      </div>
+      <div class="hero-bottom">
+        <span class="vertical-note">ONE HEART · ONE YOU · INFINITE LOVE</span>
+        <a class="discover" href="#letter">ЛИСТАЙ НИЖЕ <span>↓</span></a>
+        <span class="date-note">С ЛЮБОВЬЮ,<br>ТВОЙ МАКСИМ</span>
+      </div>
+      <div class="floating-heart fh-one">♡</div><div class="floating-heart fh-two">✧</div><div class="floating-heart fh-three">♥</div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>Я ЛЮБЛЮ ТЕБЯ, НАСТЯ</span><b>♥</b><span>СЕГОДНЯ · ЗАВТРА · ВСЕГДА</span><b>♥</b><span>ТЫ МОЁ САМОЕ ТЁПЛОЕ ЧУВСТВО</span><b>♥</b><span>Я ЛЮБЛЮ ТЕБЯ, НАСТЯ</span><b>♥</b><span>СЕГОДНЯ · ЗАВТРА · ВСЕГДА</span><b>♥</b><span>ТЫ МОЁ САМОЕ ТЁПЛОЕ ЧУВСТВО</span><b>♥</b>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="moments">
+      <div class="section-head"><span>01 / МОЯ ЛЮБИМАЯ</span><span>МАЛЕНЬКАЯ ГАЛЕРЕЯ БОЛЬШОГО ЧУВСТВА</span></div>
+      <div class="gallery-intro">
+        <h2>Красота,<br>которую <em>не описать.</em></h2>
+        <p>Ты моё солнце в этом ночном небе</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card photo-large">
+          <div class="photo-frame"><img src="img/2.jpg" alt="Заглушка фотографии девушки"><span class="photo-index">01 — HER SMILE</span><span class="photo-heart">♡</span></div>
+          <figcaption>Твоя улыбка — мой любимый свет.</figcaption>
+        </figure>
+        <figure class="photo-card photo-tall">
+          <div class="photo-frame"><img src="img/1.jpg" alt="Заглушка портрета девушки"><span class="photo-index">02 — MY SUN</span><span class="photo-heart">♡</span></div>
+          <figcaption>В тебе есть что-то совершенно особенное.</figcaption>
+        </figure>
+        <figure class="photo-card photo-small">
+          <div class="photo-frame"><img src="img/3.jpg" alt="Заглушка фотографии девушки"><span class="photo-index">03 — MY PERSON</span><span class="photo-heart">♡</span></div>
+          <figcaption>И снова ты. И снова моё сердце.</figcaption>
+        </figure>
+      </div>
+      <div class="gallery-footnote"><span>✦</span> КАЖДЫЙ КАДР — МАЛЕНЬКАЯ ВСЕЛЕННАЯ <span>✦</span></div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter-glow"></div>
+      <div class="section-head"><span>02 / НЕСКОЛЬКО СЛОВ</span><span>ОТ СЕРДЦА К СЕРДЦУ</span></div>
+      <div class="letter-wrap">
+        <div class="letter-stamp">FOR<br>NASTYA<br><span>♥</span></div>
+        <p class="letter-kicker">МОЯ ДОРОГАЯ НАСТЯ,</p>
+        <h2>Я не умею<br>измерять <em>любовь.</em></h2>
+        <div class="letter-body">
+          <p>Но если бы можно было собрать все моменты, когда я улыбаюсь из-за тебя, получилось бы целое созвездие.</p>
+          <p>Мне нравится, что ты — это ты. Твой взгляд, твой голос, твои привычки, твоя улыбка и даже те мелочи, которые, возможно, ты сама не замечаешь.</p>
+          <p>Я хочу, чтобы ты всегда помнила: ты невероятная. И это не просто красивые слова — это то, что я чувствую.</p>
+        </div>
+        <div class="letter-sign">Обнимаю крепко <span>♥</span><br><em>твой Максим</em></div>
+      </div>
+      <div class="letter-decoration">LOVE<br>LETTER<br><span>№ 0067</span></div>
+    </section>
+
+    <section class="reasons-section">
+      <div class="section-head"><span>03 / ЕСЛИ СПРОСЯТ ПОЧЕМУ</span><span>ОТВЕТ ПРОСТОЙ</span></div>
+      <h2>1000 причин.<br><em>И всё равно мало.</em></h2>
+      <div class="reason-grid">
+        <div class="reason"><span>01</span><p>Потому что рядом с тобой даже обычный день становится особенным.</p><b>✦</b></div>
+        <div class="reason"><span>02</span><p>Потому что твоя улыбка способна исправить мой самый сложный день.</p><b>♡</b></div>
+        <div class="reason"><span>03</span><p>Потому что мне хочется узнавать тебя снова и снова.</p><b>✧</b></div>
+        <div class="reason"><span>04</span><p>Потому что ты — это ты. И для меня этого достаточно.</p><b>♥</b></div>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-stars"></div>
+      <div class="final-heart">♥</div>
+      <p class="final-overline">И ЭТО ЕЩЁ НЕ ВСЁ...</p>
+      <h2>Я люблю<br><em>тебя, Настя.</em></h2>
+      <p class="final-sub">Не только на этой странице.<br>Не только сегодня. Всегда.</p>
+      <button class="final-button" id="finalButton">НАЖМИ, ЕСЛИ УЛЫБНУЛАСЬ <span>♡</span></button>
+      <div class="final-signature">СОЗДАНО С ЛЮБОВЬЮ · M × N · ∞</div>
+    </section>
+  </main>
+
+  <div class="love-burst" id="loveBurst"><div class="burst-heart">♥</div><p>ТЫ МОЁ СЧАСТЬЕ, НАСТЯ</p><span>И Я ОЧЕНЬ ТЕБЯ ЛЮБЛЮ</span></div>
+  <div class="toast" id="toast">МОЁ СЕРДЦЕ — ТВОЁ</div>
+  <audio id="backgroundMusic" loop>
+    <source src="song/TV.mp3" type="audio/mpeg">
+</audio>
+  <script src="script.js"></script>
+</body>
+</html>
